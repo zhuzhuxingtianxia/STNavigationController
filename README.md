@@ -77,7 +77,7 @@ Add Packages遇到的问题：
 
 ---->
 
-## 实例
+## 示例
 
 * 首先`import STNavigationController`
 * 然后将原来的`UINavigationController`替换为`STNavigationController`即可.
